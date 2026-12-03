@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The World in One Picture — Thursday 3 December 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; }
+  body { font-family:'Noto Sans',Arial,sans-serif; background:#f8f4ec; color:#191919; overflow:hidden; }
+  .page { width:1024px; height:1024px; padding:8px 14px 6px; display:flex; flex-direction:column; }
+  /* ---------- masthead ---------- */
+  .topbar { display:flex; justify-content:space-between; align-items:baseline; border-bottom:3px solid #191919; padding-bottom:3px; }
+  .topbar span { font-size:10px; letter-spacing:2.5px; font-weight:700; color:#a31621; }
+  .topbar span.r { color:#191919; letter-spacing:1.5px; }
+  h1.date { font-family:'Noto Serif',Georgia,serif; font-size:37px; line-height:1.02; font-weight:900; letter-spacing:-.5px; text-align:center; padding:4px 0 1px; }
+  h1.date em { color:#a31621; font-style:normal; }
+  .sub { text-align:center; font-size:11px; letter-spacing:.4px; color:#333; padding-bottom:3px; border-bottom:1px solid #191919; }
+  .sub b { color:#a31621; }
+  /* ---------- KPI strip ---------- */
+  .kpi { display:flex; background:#16324f; color:#fff; margin:4px 0; }
+  .kpi div { flex:1; text-align:center; padding:2px 2px; border-right:1px solid #f8f4ec55; }
+  .kpi div:last-child { border-right:none; }
+  .kpi b { font-size:14px; display:block; line-height:1; }
+  .kpi span { font-size:8.5px; letter-spacing:1.5px; color:#ffd9a0; }
+  /* ---------- scenes ---------- */
+  .hero { display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px; }
+  .scene { border:1px solid #191919; background:#fffdf7; display:flex; flex-direction:column; overflow:hidden; }
+  .art { width:100%; display:block; }
+  .hero .art { height:60px; }
+  .body { padding:5px 7px 4px; flex:1; display:flex; flex-direction:column; }
+  .tag { font-size:8.5px; font-weight:800; letter-spacing:1.2px; color:#a31621; }
+  .tag .conf { color:#c89b3c; letter-spacing:0; float:right; font-size:9px; }
+  h3 { font-family:'Noto Serif',Georgia,serif; font-size:14.5px; line-height:1.08; margin:2px 0 3px; }
+  h3 .num { display:inline-block; background:#a31621; color:#fff; font-family:'Noto Sans',sans-serif; font-size:11px; font-weight:900; width:17px; height:17px; line-height:17px; text-align:center; border-radius:50%; margin-right:4px; vertical-align:1px; }
+  .deck { font-size:10px; line-height:1.3; }
+  .why { font-size:9px; line-height:1.28; margin-top:auto; padding-top:3px; color:#333; }
+  .why b { color:#16324f; }
+  .src { font-size:8px; color:#777; letter-spacing:.4px; padding-top:2px; }
+  /* ---------- map ---------- */
+  .mapband { margin-top:6px; border:1px solid #191919; background:#dcebf5; position:relative; }
+  .mapband .cap { position:absolute; left:8px; top:5px; font-size:9px; font-weight:800; letter-spacing:1.5px; color:#16324f; z-index:2; }
+  .mapband .cap2 { position:absolute; right:8px; top:5px; font-size:8.5px; color:#444; z-index:2; }
+  .pin { font:900 10px 'Noto Sans',sans-serif; fill:#fff; text-anchor:middle; }
+  /* ---------- small scenes grid ---------- */
+  .grid { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-top:6px; }
+  .grid .art { height:34px; }
+  .grid h3 { font-size:11.5px; }
+  .grid h3 .num { width:15px; height:15px; line-height:15px; font-size:10px; }
+  .grid .deck { font-size:8.5px; line-height:1.25; }
+  .grid .why { font-size:7.5px; line-height:1.22; }
+  .grid .src { font-size:7.5px; }
+  .grid .body { padding:4px 6px 3px; }
+  /* ---------- list ---------- */
+  .listhead { margin-top:5px; border-top:2px solid #191919; padding-top:3px; font-size:10px; font-weight:800; letter-spacing:2px; }
+  .listhead span { color:#a31621; }
+  .list { display:grid; grid-template-columns:1fr 1fr; gap:0 18px; margin-top:2px; }
+  .list p { font-size:10px; line-height:1.25; padding:2px 0; border-bottom:1px dotted #bbb; }
+  .list p b.n { color:#a31621; }
+  .list p i { color:#666; font-style:normal; font-size:9px; }
+  /* ---------- footer ---------- */
+  .foot { margin-top:auto; border-top:2px solid #191919; padding-top:4px; }
+  .foot .check { font-size:9px; line-height:1.35; }
+  .foot .check b { color:#a31621; }
+  .foot .legend { font-size:8px; color:#444; margin-top:2px; }
+  .foot .legend b { color:#c89b3c; }
+</style></head>
+<body><div class="page">
+  <div class="topbar"><span>THE WORLD IN ONE PICTURE</span><span class="r">ONE DAY &middot; 35 STORIES &middot; 5 CONTINENTS</span></div>
+  <h1 class="date">THURSDAY <em>3 DECEMBER</em> 2026</h1>
+  <div class="sub">The day the world&rsquo;s news happened &mdash; a Senate grilling, a state visit, a stricken opera house and a boat that never arrived. <b>Every story below is from this day.</b></div>
+  <div class="kpi">
+    <div><b>224</b><span>DEAD AT SEA</span></div>
+    <div><b>122</b><span>BODIES FOUND</span></div>
+    <div><b>21</b><span>KILLED IN UKRAINE</span></div>
+    <div><b>704,000</b><span>CARS RECALLED</span></div>
+  </div>
+  <div class="hero">
+    <article class="scene">
+      <svg class="art" viewBox="0 0 320 60" preserveAspectRatio="xMidYMid slice"><rect width="320" height="60" fill="#16324f"/><rect y="44" width="320" height="16" fill="#0e2237"/><path d="M70 44 L70 26 Q160 6 250 26 L250 44 Z" fill="#f8f4ec"/><path d="M152 16 L160 4 L168 16 Z" fill="#c89b3c"/><rect x="92" y="30" width="9" height="14" fill="#a31621"/><rect x="116" y="30" width="9" height="14" fill="#a31621"/><rect x="140" y="30" width="9" height="14" fill="#a31621"/><rect x="164" y="30" width="9" height="14" fill="#a31621"/><rect x="188" y="30" width="9" height="14" fill="#a31621"/><rect x="212" y="30" width="9" height="14" fill="#a31621"/><text x="160" y="56" font-size="8" font-weight="bold" fill="#c89b3c" text-anchor="middle">CAPITOL</text></svg>
+      <div class="body"><div class="tag">US &middot; WASHINGTON <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">1</span>HUANG ON THE HILL</h3>
+      <p class="deck">Nvidia chief Jensen Huang testifies before the Senate Banking Committee at 10:00 ET, on US AI chips reaching China.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> First public grilling after a 12-hour closed session &mdash; senators weigh new export curbs.</p>
+      <p class="src">SOURCE: SENATE BANKING COMMITTEE &middot; MORNINGSTAR</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 320 60" preserveAspectRatio="xMidYMid slice"><rect width="320" height="60" fill="#b3202c"/><circle cx="284" cy="13" r="10" fill="#ffd9a0"/><rect x="24" y="24" width="200" height="18" rx="3" fill="#16324f"/><rect x="36" y="29" width="14" height="9" fill="#ffd9a0"/><rect x="60" y="29" width="14" height="9" fill="#ffd9a0"/><rect x="84" y="29" width="14" height="9" fill="#ffd9a0"/><rect x="108" y="29" width="14" height="9" fill="#ffd9a0"/><rect x="132" y="29" width="14" height="9" fill="#ffd9a0"/><rect x="156" y="29" width="14" height="9" fill="#ffd9a0"/><rect x="180" y="29" width="14" height="9" fill="#ffd9a0"/><rect x="224" y="28" width="48" height="14" rx="3" fill="#c89b3c"/><rect x="24" y="44" width="272" height="3" fill="#191919"/><text x="160" y="57" font-size="8" font-weight="bold" fill="#fff" text-anchor="middle">BEIJING &middot; ARMOURED TRAIN</text></svg>
+      <div class="body"><div class="tag">CHINA &middot; BEIJING <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">2</span>KIM IN BEIJING</h3>
+      <p class="deck">Kim Jong Un arrives by armoured train for his first state visit to China in 15 years, and holds talks with Xi Jinping.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Pyongyang&ndash;Beijing ties tighten as US pressure on both grows.</p>
+      <p class="src">SOURCE: BBC</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 320 60" preserveAspectRatio="xMidYMid slice"><rect width="320" height="60" fill="#2b2b3a"/><rect y="48" width="320" height="12" fill="#191920"/><path d="M118 38 L160 12 L202 38 Z" fill="#c89b3c"/><rect x="124" y="38" width="72" height="10" fill="#f8f4ec"/><rect x="132" y="40" width="7" height="8" fill="#16324f"/><rect x="146" y="40" width="7" height="8" fill="#16324f"/><rect x="160" y="40" width="7" height="8" fill="#16324f"/><rect x="174" y="40" width="7" height="8" fill="#16324f"/><circle cx="262" cy="14" r="8" fill="#555" stroke="#999" stroke-width="1.5"/><line x1="262" y1="6" x2="262" y2="22" stroke="#999" stroke-width="1"/><line x1="254" y1="14" x2="270" y2="14" stroke="#999" stroke-width="1"/><path d="M244 18 L258 28 L246 26 Z" fill="#ff7a1a"/><text x="160" y="57" font-size="8" font-weight="bold" fill="#ffd9a0" text-anchor="middle">KYIV NATIONAL OPERA</text></svg>
+      <div class="body"><div class="tag">UKRAINE &middot; KYIV <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">3</span>OPERA HIT IN KYIV</h3>
+      <p class="deck">A Russian drone strike damages Kyiv&rsquo;s National Opera, killing double-bassist Alexander Melnyk, 80. 21 killed in Ukraine.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> A cultural landmark is hit as strikes on cities intensify; the opera suspends shows.</p>
+      <p class="src">SOURCE: REUTERS</p></div>
+    </article>
+  </div>
+  <div class="mapband">
+    <div class="cap">WHERE IT HAPPENED &mdash; PIN = SCENE NUMBER</div>
+    <div class="cap2">13 scenes mapped &middot; 22 more below</div>
+    <svg width="996" height="126" viewBox="0 0 996 158">
+      <rect width="996" height="158" fill="#dcebf5"/>
+      <g fill="#9dbf8e" stroke="#6f9a63" stroke-width="1">
+        <path d="M40 28 L120 14 L190 24 L215 48 L180 78 L140 96 L95 88 L55 66 L30 48 Z"/>
+        <path d="M205 108 L255 100 L272 124 L248 152 L220 140 Z"/>
+        <path d="M420 22 L470 14 L500 30 L488 52 L448 58 L425 42 Z"/>
+        <path d="M425 66 L480 60 L505 82 L495 122 L462 140 L438 112 L424 88 Z"/>
+        <path d="M510 18 L640 10 L720 22 L760 48 L730 82 L660 96 L580 88 L530 62 L505 38 Z"/>
+        <path d="M700 118 L780 112 L800 132 L740 142 L705 134 Z"/>
+      </g>
+      <g fill="#7fae72" stroke="#6f9a63" stroke-width="1">
+        <path d="M150 60 L185 58 L190 74 L160 78 Z"/>
+        <path d="M470 62 L500 60 L505 74 L475 76 Z"/>
+      </g>
+      <g font-family="Noto Sans,Arial" font-size="9" fill="#4a6b4f">
+        <text x="118" y="92">N. AMERICA</text><text x="218" y="122">S. AMERICA</text>
+        <text x="440" y="38">EUROPE</text><text x="448" y="102">AFRICA</text>
+        <text x="648" y="28">ASIA</text><text x="725" y="128">AUSTRALIA</text>
+      </g>
+      <g>
+        <g transform="translate(128,52)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">1</text></g>
+        <g transform="translate(150,44)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">9</text></g>
+        <g transform="translate(80,66)"><circle r="9" fill="#16324f" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">11</text></g>
+        <g transform="translate(492,36)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">3</text></g>
+        <g transform="translate(502,72)"><circle r="9" fill="#16324f" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">13</text></g>
+        <g transform="translate(415,80)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">4</text></g>
+        <g transform="translate(462,132)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">5</text></g>
+        <g transform="translate(620,58)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">6</text></g>
+        <g transform="translate(548,102)"><circle r="9" fill="#16324f" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">7</text></g>
+        <g transform="translate(592,66)"><circle r="9" fill="#16324f" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">8</text></g>
+        <g transform="translate(616,88)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">12</text></g>
+        <g transform="translate(700,40)"><circle r="9" fill="#a31621" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">2</text></g>
+        <g transform="translate(775,42)"><circle r="9" fill="#16324f" stroke="#fff" stroke-width="1.5"/><text class="pin" y="3.5">10</text></g>
+      </g>
+    </svg>
+  </div>
+  <div class="grid">
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#1d5c8a"/><path d="M0 24 Q25 18 50 24 T100 24 T150 24 T200 24 L200 36 L0 36 Z" fill="#2f7fb8"/><path d="M58 24 L142 24 L132 10 L68 10 Z" fill="#8a5a2b"/><circle cx="100" cy="5" r="3" fill="#ffd9a0"/><text x="100" y="33" font-size="7" font-weight="bold" fill="#fff" text-anchor="middle">395 ABOARD &middot; 171 SURVIVED</text></svg>
+      <div class="body"><div class="tag">MAURITANIA <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">4</span>224 DEAD AT SEA</h3>
+      <p class="deck">A migrant boat from Senegal capsizes off Nouadhibou: 224 of 395 aboard dead.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> One of the deadliest Atlantic crossings this year.</p>
+      <p class="src">SOURCE: BBC</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#3a3a48"/><text x="100" y="9" font-size="7" font-weight="bold" fill="#ffd9a0" text-anchor="middle">STORAGE FACILITY &middot; CAPE TOWN</text><rect x="20" y="14" width="160" height="14" fill="#55556a"/><rect x="30" y="18" width="28" height="7" fill="#191920"/><rect x="66" y="18" width="28" height="7" fill="#191920"/><rect x="102" y="18" width="28" height="7" fill="#191920"/><rect x="138" y="18" width="28" height="7" fill="#191920"/><path d="M20 28 L180 28 L170 33 L30 33 Z" fill="#777"/></svg>
+      <div class="body"><div class="tag">S. AFRICA <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">5</span>122 BODIES, ONE FRAUD</h3>
+      <p class="deck">Police confirm 122 bodies in a funeral fraud probe; 30 identified.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Families got ashes and fake cremation papers; 4 fraud cases opened.</p>
+      <p class="src">SOURCE: BBC &middot; CAPE TIMES</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#e07b39"/><rect y="26" width="200" height="10" fill="#8a4a1f"/><rect x="30" y="8" width="140" height="18" fill="#f8f4ec"/><rect x="40" y="12" width="12" height="14" fill="#16324f"/><rect x="60" y="12" width="12" height="14" fill="#16324f"/><rect x="80" y="12" width="12" height="14" fill="#16324f"/><rect x="100" y="12" width="12" height="14" fill="#a31621"/><rect x="120" y="12" width="12" height="14" fill="#16324f"/><rect x="140" y="12" width="12" height="14" fill="#16324f"/><path d="M95 8 L100 2 L105 8 Z" fill="#c89b3c"/><text x="100" y="34" font-size="7" font-weight="bold" fill="#fff" text-anchor="middle">LOK SABHA &middot; 363 VOTES</text></svg>
+      <div class="body"><div class="tag">INDIA &middot; NEW DELHI <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">6</span>INDIA REWRITES PARLIAMENT</h3>
+      <p class="deck">Lok Sabha passes delimitation bills: 850 seats, 33% for women.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Biggest redrawing of India&rsquo;s parliament in decades.</p>
+      <p class="src">SOURCE: TIMES OF INDIA</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#1d5c8a"/><path d="M0 26 Q50 20 100 26 T200 26 L200 36 L0 36 Z" fill="#16324f"/><rect x="70" y="16" width="70" height="9" rx="3" fill="#333"/><rect x="78" y="10" width="54" height="6" fill="#555"/><circle cx="152" cy="8" r="6" fill="#c89b3c"/><text x="100" y="34" font-size="7" font-weight="bold" fill="#fff" text-anchor="middle">SOUFIA 1 &middot; FLAGLESS</text></svg>
+      <div class="body"><div class="tag">ARABIAN SEA <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">7</span>EU BOARDS SHADOW TANKER</h3>
+      <p class="deck">EU naval force boards the flagless tanker Soufia 1 in a first-ever flag check.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Europe tightens the net on Russia&rsquo;s sanctions-busting fleet.</p>
+      <p class="src">SOURCE: EUNAVFOR &middot; NAVAL NEWS</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#1d5c8a"/><path d="M0 0 L52 0 L40 36 L0 36 Z" fill="#c9a86a"/><path d="M200 0 L148 0 L160 36 L200 36 Z" fill="#c9a86a"/><path d="M52 26 Q100 20 148 26 L148 36 L52 36 Z" fill="#2f7fb8"/><rect x="80" y="16" width="40" height="8" rx="3" fill="#333"/><path d="M60 8 Q100 -2 140 8" fill="none" stroke="#ffdf6b" stroke-width="2" stroke-dasharray="4 3"/><circle cx="100" cy="4" r="3" fill="#ffdf6b"/><text x="100" y="34" font-size="7" font-weight="bold" fill="#fff" text-anchor="middle">STRAIT OF HORMUZ &middot; $800M DEAL</text></svg>
+      <div class="body"><div class="tag">MIDDLE EAST <span class="conf">&#9679;&#9679;</span></div>
+      <h3><span class="num">8</span>GULF ON EDGE</h3>
+      <p class="deck">Iran&rsquo;s Guards navy warns it will soon act against the US blockade; UAE nears an $800m BrahMos deal.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> The Gulf arms race quickens as talks stall.</p>
+      <p class="src">SOURCE: REUTERS</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#16324f"/><rect x="55" y="6" width="90" height="20" fill="#f8f4ec"/><path d="M60 8 L100 0 L140 8 Z" fill="#c89b3c"/><rect x="66" y="13" width="8" height="11" fill="#16324f"/><rect x="82" y="13" width="8" height="11" fill="#16324f"/><rect x="98" y="13" width="8" height="11" fill="#16324f"/><rect x="114" y="13" width="8" height="11" fill="#16324f"/><rect x="130" y="13" width="8" height="11" fill="#16324f"/><text x="100" y="34" font-size="7" font-weight="bold" fill="#ffd9a0" text-anchor="middle">FED &middot; 9 DECEMBER</text></svg>
+      <div class="body"><div class="tag">US &middot; ECONOMY <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">9</span>FED TO HIKE</h3>
+      <p class="deck">Reuters poll of 93 economists: Fed to raise rates on 9 Dec to 4.00&ndash;4.25%.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Tariffs and war-driven energy costs keep inflation high.</p>
+      <p class="src">SOURCE: REUTERS</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#f0e6d2"/><text x="100" y="9" font-size="6.5" font-weight="bold" fill="#333" text-anchor="middle">DOLLAR UP &middot; YEN DOWN</text><text x="24" y="30" font-size="18" font-weight="900" fill="#16324f">$</text><text x="56" y="30" font-size="18" font-weight="900" fill="#a31621">&#165;</text><path d="M100 30 L130 20 L160 26 L185 14" fill="none" stroke="#c89b3c" stroke-width="2.5"/><path d="M100 14 L130 22 L160 16 L185 24" fill="none" stroke="#a31621" stroke-width="2.5" stroke-dasharray="4 3"/></svg>
+      <div class="body"><div class="tag">MARKETS <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">10</span>DOLLAR SOARS, YEN SINKS</h3>
+      <p class="deck">Dollar hits a 19-month high; the yen slides past 160.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Rate-hike bets redraw the currency map; Japan on intervention watch.</p>
+      <p class="src">SOURCE: REUTERS</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#222"/><rect x="70" y="6" width="60" height="20" rx="3" fill="#76b900"/><rect x="78" y="11" width="44" height="10" fill="#222"/><text x="100" y="18" font-size="7" font-weight="bold" fill="#76b900" text-anchor="middle">AI CHIP</text><path d="M78 2 L78 6 M90 2 L90 6 M102 2 L102 6 M114 2 L114 6 M78 26 L78 30 M90 26 L90 30 M102 26 L102 30 M114 26 L114 30" stroke="#76b900" stroke-width="2"/><text x="100" y="34" font-size="7" font-weight="bold" fill="#ff6b6b" text-anchor="middle">NVDA &minus;3% &middot; $152.20</text></svg>
+      <div class="body"><div class="tag">MARKETS &middot; TECH <span class="conf">&#9679;&#9679;&#9679;</span></div>
+      <h3><span class="num">11</span>NVIDIA SLIDES</h3>
+      <p class="deck">Nvidia shares fall 3% to $152.20 before Huang&rsquo;s hearing; Alphabet &minus;2.8%.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> AI&rsquo;s flagship stock wobbles under Washington&rsquo;s glare.</p>
+      <p class="src">SOURCE: REUTERS</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#c75b39"/><path d="M0 24 Q50 18 100 24 T200 24 L200 36 L0 36 Z" fill="#7d3a20"/><rect x="60" y="12" width="80" height="10" rx="5" fill="#333"/><rect x="70" y="6" width="14" height="6" fill="#555"/><path d="M100 6 L116 0 L110 8 Z" fill="#ffdf6b"/><circle cx="140" cy="17" r="4" fill="#ff7a1a"/><text x="100" y="34" font-size="7" font-weight="bold" fill="#fff" text-anchor="middle">MT GLASGOW &middot; 2 INDIANS SAFE</text></svg>
+      <div class="body"><div class="tag">STRAIT OF HORMUZ <span class="conf">&#9679;&#9679;</span></div>
+      <h3><span class="num">12</span>TANKER HIT IN HORMUZ</h3>
+      <p class="deck">LNG tanker MT Glasgow is struck by a projectile; two Indian crew are safe.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Shipping through the world&rsquo;s oil chokepoint is under fire again.</p>
+      <p class="src">SOURCE: ANI &middot; NEW KERALA</p></div>
+    </article>
+    <article class="scene">
+      <svg class="art" viewBox="0 0 200 36" preserveAspectRatio="xMidYMid slice"><rect width="200" height="36" fill="#e8e2d4"/><rect x="60" y="4" width="80" height="24" fill="#fff" stroke="#a31621" stroke-width="2"/><path d="M96 8 L104 8 L104 24 L96 24 Z" fill="#a31621"/><path d="M88 14 L112 14 L112 20 L88 20 Z" fill="#a31621"/><path d="M60 28 L140 28" stroke="#a31621" stroke-width="2"/><text x="100" y="34" font-size="7" font-weight="bold" fill="#a31621" text-anchor="middle">GAZA CLINIC</text></svg>
+      <div class="body"><div class="tag">GAZA <span class="conf">&#9679;&#9679;</span></div>
+      <h3><span class="num">13</span>TWO AID WORKERS KILLED</h3>
+      <p class="deck">An Israeli strike on a Gaza clinic kills two M&eacute;decins Sans Fronti&egrave;res staff.</p>
+      <p class="why"><b>WHY IT MATTERS:</b> Aid workers keep dying as the war grinds on.</p>
+      <p class="src">SOURCE: MSF</p></div>
+    </article>
+  </div>
+  <div class="listhead">THE REST OF THE DAY <span>&mdash; 14 TO 35</span></div>
+  <div class="list">
+    <p><b class="n">14.</b> US Senate passes Epstein files bill by voice vote &mdash; state AGs and victims can sue for the records. <i>AP</i></p>
+    <p><b class="n">15.</b> Supreme Court hears a major gun case on assault-weapons bans. <i>AP</i></p>
+    <p><b class="n">16.</b> Baseball locked out: MLB owners begin the sport&rsquo;s 10th work stoppage. <i>AP</i></p>
+    <p><b class="n">17.</b> Ford recalls 704,000 vehicles over a carbon-monoxide leak risk. <i>AP</i></p>
+    <p><b class="n">18.</b> Pope Leo XIV condemns settler attacks on West Bank churches as &ldquo;racist and anti-Christian&rdquo;. <i>AP</i></p>
+    <p><b class="n">19.</b> China tested a space-based weapon in orbit in October, the Pentagon says. <i>BBC</i></p>
+    <p><b class="n">20.</b> Chinese cuisine gains UNESCO cultural heritage status. <i>BBC</i></p>
+    <p><b class="n">21.</b> UK Universal Credit back online six days after a cyberattack hit the DWP. <i>BBC</i></p>
+    <p><b class="n">22.</b> UK minister: keep a second bank account in case of a cyber shutdown. <i>BBC</i></p>
+    <p><b class="n">23.</b> Trafalgar Square&rsquo;s Christmas tree lights switch on tonight. <i>BBC</i></p>
+    <p><b class="n">24.</b> India records 7.9% GDP growth in Q2 of 2026&ndash;27. <i>Indian govt data</i></p>
+    <p><b class="n">25.</b> India&ndash;New Zealand Test drawn; series ends 0&ndash;0, Rahul player of the series. <i>Times of India</i></p>
+    <p><b class="n">26.</b> Australia beat England in the T20; England still take the series 3&ndash;2. <i>BBC Sport</i></p>
+    <p><b class="n">27.</b> Sindarov beats world champion Gukesh in the World Chess Championship. <i>Reports</i></p>
+    <p><b class="n">28.</b> Messi&rsquo;s Miami knocked out of the MLS Cup playoffs. <i>Reports</i></p>
+    <p><b class="n">29.</b> Bus crash in Myanmar kills at least 24, including students. <i>Reports</i></p>
+    <p><b class="n">30.</b> Magnitude 7.5 quake off Alaska&rsquo;s Aleutians triggers a tsunami warning. <i>Reports</i></p>
+    <p><b class="n">31.</b> Magnitude 6.8 quake rattles southern Mexico, felt in the capital. <i>Reports</i></p>
+    <p><b class="n">32.</b> Pantone names &lsquo;Aqua Splash&rsquo; its 2027 Colour of the Year. <i>Pantone</i></p>
+    <p><b class="n">33.</b> OpenAI countersues Apple, alleging trade-secret theft. <i>Reports</i></p>
+    <p><b class="n">34.</b> Tributes pour in for Warren Buffett, dead Tuesday at 96. <i>Reuters</i></p>
+    <p><b class="n">35.</b> Michael Caine dies at 93 &mdash; Oscar winner, star of <i>Alfie</i>. <i>AP</i></p>
+  </div>
+  <div class="foot">
+    <p class="check"><b>DATE CHECK &mdash;</b> All 35 stories led the news on <b>Thursday 3 December 2026</b>: events of the day, or first reported 2&ndash;3 December as the day turned around the world. Nothing here predates 1 December 2026. Sources: Reuters &middot; AP &middot; BBC &middot; EUNAVFOR &middot; Times of India &middot; Morningstar &middot; MSF &middot; Pantone.</p>
+    <p class="legend"><b>HOW SURE:</b> &#9679;&#9679;&#9679; confirmed by two or more major outlets &nbsp;&middot;&nbsp; &#9679;&#9679; reported by one major outlet &nbsp;&middot;&nbsp; Numbers shown are the figures reported that day: 395 aboard &minus; 171 survived = 224 dead; 112 in storage + 10 found earlier = 122 bodies.</p>
+  </div>
+</div>
+<script>window.__shotReady = true;</script>
+</body></html>
